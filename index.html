@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magazine</title>
+    <!--added the font-->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <!--linked css-->
+    <link rel="stylesheet" href="style.css"/>
+   
+
+</head>
+
+<body>
+    <!--navigation-->
+   <nav>
+    <div class="logo">W.</div>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">New</a></li>
+        <li><a href="#">Popular</a></li>
+        <li><a href="#" class="active">Trending</a></li>
+        <li><a href="#">Categories</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Open menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+    </div>
+   </nav> 
+
+   <!--Main content-->
+   <main>
+    <div class="hero-grid">
+
+        <div class="hero-left">
+            <img src="images/hero.jfif" alt="The future of W" class="hero-img"/>
+            <div class="hero-body">
+                <h1 class="hero-title">The Bright future of Web 3.0?</h1>
+                <p class="hero-desc">We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. But is it really fulfulling its promise? </p>
+                <a href="#" class="btn-read">Read More</a>
+            </div>
+        </div>
+
+        <aside class="new-sidebar">
+        <div class="section-label">New</div>
+
+        <div class="sidebar-article">
+          <h3>Hydrogen VS Electric Cars</h3>
+          <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+        </div>
+
+        <div class="sidebar-article">
+          <h3>The Downsides of AI Artistry</h3>
+          <p>What are the possible adverse effects of on-demand AI image generation?</p>
+        </div>
+        
+        <!-- RIGHT: new sidebar -->
+        <div class="sidebar-article">
+          <h3>Is VC Funding Drying Up?</h3>
+          <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+        </div>
+        </aside>
+
+    </div>
+    <!-- The numbered article row -->
+    <div class="articles-row">
+
+      <div class="article-card">
+        <!-- ARTICLE 1 IMAGE -->
+        <img src="images/another.jfif" alt="Reviving Retro PCs" class="article-thumb" />
+        <div>
+          <div class="article-num">01</div>
+          <h3>Reviving Retro PCs</h3>
+          <p>What happens when old PCs are given modern upgrades?</p>
+        </div>
+      </div>
+
+       <div class="article-card">
+        <!-- ARTICLE 2 IMAGE -->
+        <img src="images/article.jfif" alt="Top 10 Laptops of 2022" class="article-thumb" />
+        <div>
+          <div class="article-num">02</div>
+          <h3>Top 10 Laptops of 2022</h3>
+          <p>Our best picks for various needs and budgets.</p>
+        </div>
+      </div>
+       <div class="article-card">
+        <!-- ARTICLE 3 IMAGE -->
+        <img src="images/city.jfif" alt="The Growth of Gaming" class="article-thumb" />
+        <div>
+          <div class="article-num">03</div>
+          <h3>The Growth of Gaming</h3>
+          <p>How the pandemic has sparked fresh opportunities.</p>
+        </div>
+      </div>
+    </div>
+
+   </main>
+
+   <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-backdrop" id="menuBackdrop"></div>
+    <div class="mobile-menu-panel">
+      <button class="mobile-menu-close" id="menuClose" aria-label="Close menu">&#x2715;</button>
+      <ul class="mobile-menu-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">New</a></li>
+        <li><a href="#">Popular</a></li>
+        <li><a href="#">Trending</a></li>
+        <li><a href="#">Categories</a></li>
+      </ul>
+    </div>
+  </div>
+
+
+
+
+    <!--linked javascript-->
+    <script src="script.js"></script>
+</body>
+</html>
